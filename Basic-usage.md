@@ -1,6 +1,6 @@
 First, we have to map the Solr document to a class. Let's use a subset of the default schema that comes with the Solr distribution:
 
-```
+```C#
 public class Product {
     [SolrUniqueKey("id")]
     public string Id { get; set; }
@@ -23,7 +23,7 @@ It's just a POCO with some attributes: SolrField maps the attribute to a Solr fi
 
 Now we'll write some tests using this mapped class. Let's initialize the library:
 
-```
+```C#
 [TestFixtureSetUp]
 public void FixtureSetup() {
     Startup.Init<Product>("http://localhost:8983/solr");
@@ -32,7 +32,7 @@ public void FixtureSetup() {
 
 Let's add a document (make sure you have a running Solr instance before running this test):
 
-```
+```C#
 [Test]
 public void Add() {
     var p = new Product {
@@ -54,7 +54,7 @@ public void Add() {
 
 Let's see if the document is where we left it:
 
-```
+```C#
 [Test]
 public void Query() {
     var solr = ServiceLocator.Current.GetInstance<ISolrOperations<Product>>();
