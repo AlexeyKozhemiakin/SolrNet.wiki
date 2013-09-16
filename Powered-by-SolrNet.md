@@ -1,6 +1,3 @@
-#summary Websites, products and companies using SolrNet
-#labels Featured
-
 ## Websites, products and companies using SolrNet
 
  * http://www.education.gov.uk
