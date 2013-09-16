@@ -6,8 +6,8 @@ Screenshot:
 
 Requirements:
 
- * .NET 3.5 SP1
- * ASP.NET MVC 2.0
- * Java 1.5 or better
+ * [.NET 3.5 SP1](http://www.microsoft.com/en-us/download/details.aspx?id=22)
+ * [ASP.NET MVC 2.0](http://www.microsoft.com/en-us/download/details.aspx?id=22079)
+ * [Java 1.5 or better](http://www.java.com/en/download/index.jsp)
 
 After downloading and extracting the sample app, run `runsample.bat` to fire up the included Solr and Cassini.
